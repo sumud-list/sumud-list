@@ -1,0 +1,28 @@
+# BDS priority/pressure targets (complicity criteria, not Israeli ownership) — optional, NOT in blocklist.txt
+# Warning: blocking these breaks major services (Xbox, Google, Microsoft, Amazon).
+chevron.com
+texaco.com
+intel.com
+dell.com
+hp.com
+carrefour.com
+axa.com
+disneyplus.com
+xbox.com
+remax.com
+reebok.com
+google.com
+microsoft.com
+amazon.com
+expedia.com
+airbnb.com
+booking.com
+siemens.com
+cisco.com
+mcdonalds.com
+coca-cola.com
+papajohns.com
+burgerking.com
+pizzahut.com
+zara.com
+palantir.com
